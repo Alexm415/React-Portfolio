@@ -14,9 +14,6 @@ function Body() {
           ends and databases.
         </p>
         <p className="lead">I am a full stack developer, from San Francisco. 😎</p>
-        <p className="owner-badge">
-          <span className="dot" aria-hidden="true"></span> Part business owner of Compupod SF
-        </p>
         <div className="hero-actions">
           <Link to="/portfolio" className="btn btn-primary">
             View my work

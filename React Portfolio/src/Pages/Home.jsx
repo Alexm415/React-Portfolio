@@ -19,8 +19,8 @@ const focus = [
   },
   {
     icon: "fa-solid fa-briefcase",
-    title: "Business",
-    text: "Part business owner of Compupod SF.",
+    title: "Client work",
+    text: "Websites and apps for local businesses, from front end through deploy.",
   },
 ];
 
