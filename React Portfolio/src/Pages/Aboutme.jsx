@@ -16,6 +16,7 @@ const ventures = [
       "Electronics repair in San Francisco for phones, computers, game consoles, and more.",
     address: "2433 Mission Street, San Francisco, CA 94110",
     links: [
+      { label: "Email", href: "mailto:alex@compupodsf.com" },
       { label: "Website", href: "https://www.compupodsf.com/" },
       {
         label: "Google Maps",
