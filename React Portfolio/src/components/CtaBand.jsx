@@ -8,7 +8,7 @@ export default function CtaBand() {
         <div>
           <p className="eyebrow">Let&apos;s connect</p>
           <h2 className="cta-title">Have a project or question in mind?</h2>
-          <p className="muted">Reach me on GitHub, LinkedIn, or through Compupod SF.</p>
+          <p className="muted">Reach me on GitHub, LinkedIn, or by email.</p>
         </div>
         <div className="hero-actions">
           <Link to="/contact" className="btn btn-primary">
