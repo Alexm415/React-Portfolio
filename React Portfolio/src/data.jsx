@@ -9,12 +9,12 @@ import cutBurst from "./assets/blendz/burst-fade.webp";
 import clipPoster from "./assets/blendz/taper-sponge-curls-poster.jpg";
 import clipMp4 from "./assets/blendz/taper-sponge-curls.mp4";
 import clipWebm from "./assets/blendz/taper-sponge-curls.webm";
-import img0 from "../../images/Front-images/4.jpeg";
-import img1 from "../../images/Front-images/1.jpeg";
-import img2 from "../../images/Front-images/2.jpeg";
-import img3 from "../../images/Front-images/3.jpeg";
-import img4 from "../../images/Front-images/5.jpeg";
-import img5 from "../../images/Front-images/6.jpeg";
+import img0 from "../../images/Front-images/4.webp";
+import img1 from "../../images/Front-images/1.webp";
+import img2 from "../../images/Front-images/2.webp";
+import img3 from "../../images/Front-images/3.webp";
+import img4 from "../../images/Front-images/5.webp";
+import img5 from "../../images/Front-images/6.webp";
 const projects = [
   {
     id: 0,

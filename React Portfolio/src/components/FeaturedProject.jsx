@@ -53,7 +53,7 @@ function LoopClip({ video, reducedMotion }) {
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="none"
         width="406"
         height="720"
         aria-label={video.alt}
@@ -126,6 +126,8 @@ export default function FeaturedProject({ project, headingLevel = 2 }) {
             alt={project.desktopAlt || "Blendzwitdom homepage on desktop"}
             width={project.desktopWidth || 1366}
             height={project.desktopHeight || 768}
+            loading="lazy"
+            decoding="async"
           />
           {project.mobile && (
             <img
@@ -134,6 +136,8 @@ export default function FeaturedProject({ project, headingLevel = 2 }) {
               alt={project.mobileAlt || "Blendzwitdom homepage on a phone"}
               width={project.mobileWidth || 780}
               height={project.mobileHeight || 1688}
+              loading="lazy"
+              decoding="async"
             />
           )}
         </div>
