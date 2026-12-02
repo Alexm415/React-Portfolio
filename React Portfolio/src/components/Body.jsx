@@ -1,4 +1,4 @@
-import Me from "../../../images/me-hero.jpg";
+import Me from "../../../images/me-hero.webp";
 import { Link } from "react-router-dom";
 
 function Body() {
@@ -28,7 +28,7 @@ function Body() {
       </div>
       <div className="hero-media">
         <div className="hero-frame">
-          <img src={Me} alt="Portrait of Alexander Mena" className="hero-img" width="800" height="533" />
+          <img src={Me} alt="Portrait of Alexander Mena" className="hero-img" width="800" height="533" fetchPriority="high" decoding="async" />
         </div>
       </div>
     </section>

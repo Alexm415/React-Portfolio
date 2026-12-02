@@ -1,0 +1,64 @@
+/* Font Awesome 6 Free icons used on this site (CC BY 4.0 / SIL OFL / MIT).
+   Loaded after first paint so the large webfonts do not compete with LCP. */
+
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("./fonts/fa-solid-900.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Font Awesome 6 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/fa-brands-400.woff2") format("woff2");
+}
+
+.fa {
+  font-family: var(--fa-style-family, "Font Awesome 6 Free");
+  font-weight: var(--fa-style, 900);
+}
+
+.fas,
+.fa-solid,
+.fa-brands,
+.fa {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: var(--fa-display, inline-block);
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-rendering: auto;
+}
+
+.fas::before,
+.fa-solid::before,
+.fa-brands::before,
+.fa::before {
+  content: var(--fa);
+}
+
+.fas,
+.fa-solid,
+.fa {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+.fa-brands {
+  font-family: "Font Awesome 6 Brands";
+  font-weight: 400;
+}
+
+.fa-envelope { --fa: "\f0e0"; }
+.fa-display { --fa: "\e163"; }
+.fa-server { --fa: "\f233"; }
+.fa-briefcase { --fa: "\f0b1"; }
+.fa-download { --fa: "\f019"; }
+.fa-github { --fa: "\f09b"; }
+.fa-facebook { --fa: "\f09a"; }
+.fa-linkedin { --fa: "\f08c"; }

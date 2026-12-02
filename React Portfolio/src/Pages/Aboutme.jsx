@@ -1,4 +1,4 @@
-import me from "../../../images/about-portrait.jpg";
+import me from "../../../images/about-portrait.webp";
 import CtaBand from "../components/CtaBand";
 import Reveal from "../components/Reveal";
 
@@ -31,7 +31,7 @@ function Aboutme() {
     <>
       <section className="container section about">
         <div className="about-frame">
-          <img className="about-img" alt="Alexander Mena" src={me} width="1600" height="1200" />
+          <img className="about-img" alt="Alexander Mena" src={me} width="1000" height="750" />
         </div>
         <div>
           <p className="eyebrow">About Me</p>
