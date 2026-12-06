@@ -154,8 +154,7 @@ const roofingProject = {
   tags: ["React", "Vite", "CSS", "Bilingual", "GitHub Pages"],
   content:
     "A bilingual EN/ES multi-page site for a licensed LA roofing contractor, with an insurance-claim consultation offer, tap-to-call/WhatsApp, and verified BBB/CSLB trust info.",
-  live: "https://alexm415.github.io/RoofingKnights/",
-  code: "https://github.com/Alexm415/RoofingKnights",
+  comingSoon: true,
   desktop: roofingDesktop,
   mobile: roofingMobile,
   desktopAlt: "Roofing Knights homepage on desktop",
