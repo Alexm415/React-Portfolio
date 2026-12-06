@@ -173,6 +173,26 @@ h1, .page-title, .section-title, .cta-title { font-family: var(--font-display); 
 .card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem; }
 .card-meta .card-date { margin: 0; }
 .kind { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); background: var(--accent); padding: 0.2rem 0.55rem; border-radius: 6px; }
+.coming-soon {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  background: rgba(212, 175, 55, 0.08);
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+}
+.btn-coming-soon {
+  color: var(--accent);
+  border-color: rgba(212, 175, 55, 0.45);
+  background: rgba(212, 175, 55, 0.08);
+  cursor: default;
+  pointer-events: none;
+}
+.btn-coming-soon:hover { transform: none; box-shadow: none; }
+
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; padding: 0; margin: 0 0 1.1rem; }
 .tags li { font-size: 0.78rem; color: var(--text); border: 1px solid var(--border); background: var(--surface-2); padding: 0.2rem 0.6rem; border-radius: 999px; }
 .card-media { position: relative; }

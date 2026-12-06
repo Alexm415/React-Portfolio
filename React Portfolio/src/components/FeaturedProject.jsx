@@ -76,6 +76,7 @@ export default function FeaturedProject({ project, headingLevel = 2 }) {
         <div className="featured-copy">
           <div className="card-meta">
             {project.kind && <span className="kind">{project.kind}</span>}
+            {project.comingSoon && <span className="coming-soon">Coming soon</span>}
             {project.date && <span className="card-date">{project.date}</span>}
           </div>
           <Title id={project.titleId || "featured-title"} className="section-title featured-title">
@@ -91,31 +92,43 @@ export default function FeaturedProject({ project, headingLevel = 2 }) {
             </ul>
           )}
           <div className="hero-actions featured-actions">
-            <a
-              className="btn btn-primary"
-              href={project.live}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Visit live site <span aria-hidden="true">→</span>
-            </a>
-            <a
-              className="btn btn-ghost"
-              href={project.code}
-              target="_blank"
-              rel="noreferrer"
-            >
-              View code
-            </a>
-            {project.book && (
-              <a
-                className="btn btn-ghost"
-                href={project.book}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Book Now
-              </a>
+            {project.comingSoon ? (
+              <span className="btn btn-coming-soon" aria-disabled="true">
+                Coming soon
+              </span>
+            ) : (
+              <>
+                {project.live && (
+                  <a
+                    className="btn btn-primary"
+                    href={project.live}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Visit live site <span aria-hidden="true">→</span>
+                  </a>
+                )}
+                {project.code && (
+                  <a
+                    className="btn btn-ghost"
+                    href={project.code}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View code
+                  </a>
+                )}
+                {project.book && (
+                  <a
+                    className="btn btn-ghost"
+                    href={project.book}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Book Now
+                  </a>
+                )}
+              </>
             )}
           </div>
         </div>
